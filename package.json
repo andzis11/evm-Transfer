@@ -4,7 +4,7 @@
   "description": "Auto transfer system for EVM chains",
   "main": "index.js",
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node init && node src/index.js"
   },
   "dependencies": {
     "colors": "^1.4.0",
